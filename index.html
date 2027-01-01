@@ -6,30 +6,28 @@
 <style>
   body { font-family: sans-serif; max-width: 1100px; margin: auto; padding: 1rem; }
   h1 { font-weight: 300; }
-.raster { columns: 2; column-gap: 0.5rem; }
-.raster a { display: inline-block; width: 100%; vertical-align: top; margin: 0 0 0.5rem; break-inside: avoid; }
-.raster img { display: block; width: 100%; height: auto; }
+  .raster { columns: 2; column-gap: 0.5rem; }
+  @media (min-width: 900px) { .raster { columns: 3; } }
+  .raster a { display: inline-block; width: 100%; vertical-align: top; margin: 0 0 0.5rem; break-inside: avoid; }
+  .raster img { display: block; width: 100%; }
+  #popup { border: none; padding: 0.75rem; max-width: 92vw; text-align: center; background: white; color: #222; }
+  #popup img { max-width: 100%; max-height: 75vh; }
+  #popup::backdrop { background: rgba(0,0,0,0.85); }
 </style>
 <h1>Meine Fotos</h1>
 <div class="raster">
-  <a href="foto1.jpeg" data-text:"test"><img src="foto1.jpeg" alt="Foto 1"></a>
-  <a href="foto2.jpeg" data-text:"lollerspaniel"><img src="foto2.jpeg" alt="Foto 2"></a>
-  <a href="foto3.jpeg"><img src="foto3.jpeg" alt="Foto 3"></a>
-  <a href="foto4.jpeg"><img src="foto4.jpeg" alt="Foto 4"></a>
-  <a href="foto5.jpeg"><img src="foto5.jpeg" alt="Foto 5"></a>
-  <a href="foto6.jpeg"><img src="foto6.jpeg" alt="Foto 6"></a>
-  <a href="foto7.jpeg"><img src="foto7.jpeg" alt="Foto 7"></a>
+  <a href="foto1.jpg" data-text="Text zu Foto 1"><img src="foto1.jpg" alt="Foto 1"></a>
+  <a href="foto2.jpg" data-text="Text zu Foto 2"><img src="foto2.jpg" alt="Foto 2"></a>
+  <a href="foto3.jpg" data-text="Text zu Foto 3"><img src="foto3.jpg" alt="Foto 3"></a>
+  <a href="foto4.jpg" data-text="Text zu Foto 3"><img src="foto4.jpg" alt="Foto 4"></a>
+  <a href="foto5.jpg" data-text="Text zu Foto 3"><img src="foto5.jpg" alt="Foto 5"></a>
+  <a href="foto6.jpg" data-text="Text zu Foto 3"><img src="foto6.jpg" alt="Foto 6"></a>
+  <a href="foto7.jpg" data-text="Text zu Foto 3"><img src="foto7.jpg" alt="Foto 7"></a>
 </div>
 <dialog id="popup">
   <img alt="">
   <p></p>
 </dialog>
-<style>
-  #popup { border: none; padding: 0.75rem; max-width: 92vw; text-align: center; background: white; color: #666; }
-  #popup img { max-width: 100%; max-height: 75vh; }
-  #popup p { margin: 0.5rem 0 0; font-weight: 300; }
-  #popup::backdrop { background: rgba(0,0,0,0.85); }
-</style>
 <script>
   const popup = document.getElementById('popup');
   document.querySelectorAll('.raster a').forEach(link => {
