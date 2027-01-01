@@ -1,4 +1,23 @@
 <!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meine Fotos</title>
+<style>
+  body { font-family: sans-serif; max-width: 1100px; margin: auto; padding: 1rem; }
+  h1 { font-weight: 300; }
+.raster { columns: 2; column-gap: 0.5rem; }
+.raster a { display: inline-block; width: 100%; vertical-align: top; margin: 0 0 0.5rem; break-inside: avoid; }
+.raster img { display: block; width: 100%; height: auto; }
+</style>
+<h1>Meine Fotos</h1>
+<div class="raster">
+  <a href="foto1.jpg" data-text:"test"><img src="foto1.jpg" alt="Foto 1"></a>
+  <a href="foto2.jpg"><img src="foto2.jpg" alt="Foto 2"></a>
+  <a href="foto3.jpg"><img src="foto3.jpg" alt="Foto 3"></a>
+  <a href="foto4.JPG"><img src="foto4.JPG" alt="Foto 4"></a>
+  <a href="foto5.jpg"><img src="foto5.jpg" alt="Foto 5"></a>
+</div>
 <dialog id="popup">
   <img alt="">
   <p></p>
@@ -21,23 +40,4 @@
   });
   popup.addEventListener('click', () => popup.close());
 </script>
-<html lang="de">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meine Fotos</title>
-<style>
-  body { font-family: sans-serif; max-width: 1100px; margin: auto; padding: 1rem; }
-  h1 { font-weight: 300; }
-.raster { columns: 2; column-gap: 0.5rem; }
-.raster a { display: inline-block; width: 100%; vertical-align: top; margin: 0 0 0.5rem; break-inside: avoid; }
-.raster img { display: block; width: 100%; height: auto; }
-</style>
-<h1>Meine Fotos</h1>
-<div class="raster">
-  <a href="foto1.jpg" data-text:"test"><img src="foto1.jpg" alt="Foto 1"></a>
-  <a href="foto2.jpg"><img src="foto2.jpg" alt="Foto 2"></a>
-  <a href="foto3.jpg"><img src="foto3.jpg" alt="Foto 3"></a>
-  <a href="foto4.JPG"><img src="foto4.JPG" alt="Foto 4"></a>
-  <a href="foto5.jpg"><img src="foto5.jpg" alt="Foto 5"></a>
-</div>
 </html>
